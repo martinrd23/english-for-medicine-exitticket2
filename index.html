@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English for Medicine · Session 02 · Exit Ticket</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Patrick+Hand&display=swap');
+:root{--navy:#17324D;--navy2:#0D2F52;--blue:#2E8FB8;--sky:#EAF6FD;--mint:#EAF7F2;--yellow:#FFD75E;--line:#D7E3EB;--muted:#667D90;--shadow:0 14px 40px #17324d1c}
+*{box-sizing:border-box}body{margin:0;background:#EDF3F6;color:var(--navy);font:16px Nunito,Arial,sans-serif}button,select{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}button:focus-visible,select:focus-visible{outline:3px solid #2E8FB8;outline-offset:3px}.top{background:linear-gradient(90deg,var(--navy2),#1B5D8C);color:white;padding:15px clamp(18px,4vw,48px);display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:4px solid var(--yellow)}.brand{font-weight:900;font-size:16px}.brand small{display:block;color:#C7E3F2;font-size:11px;letter-spacing:.06em}.topright{text-align:right;font-weight:800;font-size:13px}.wrap{max-width:1080px;margin:28px auto;padding:0 18px 30px}.panel{background:white;border:1px solid #DCE7EE;border-radius:24px;box-shadow:var(--shadow);padding:clamp(22px,4vw,48px)}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);font-weight:900}h1{font-size:clamp(42px,6vw,68px);line-height:1.07;margin:10px 0 12px}h1 em{font-family:'Patrick Hand',Nunito,Arial,sans-serif;font-style:normal;font-weight:400;background:linear-gradient(transparent 68%,var(--yellow) 68%)}h2{font-size:clamp(25px,3.6vw,36px);line-height:1.2;margin:10px 0 15px}h3{margin:0 0 8px;font-size:20px}p{line-height:1.55}.muted{color:var(--muted)}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.note{background:#FFF4C7;border-radius:20px;padding:25px;box-shadow:0 8px 20px #17324d0c}.note strong{font-size:34px;display:block}.note p{margin:8px 0}.statgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}.stat{background:var(--sky);border:1px solid var(--line);padding:17px;border-radius:15px}.stat:nth-child(2){background:var(--mint)}.stat:nth-child(3){background:#FFF9E6}.stat b{font-size:27px;display:block}.stat small{font-weight:800;color:#4a6376}.callout{background:#FFF6D9;border-left:5px solid var(--yellow);border-radius:12px;padding:14px 17px;font-size:14px;font-weight:700;margin:18px 0;line-height:1.5}.main,.secondary{border:2px solid var(--navy);background:var(--navy);color:white;padding:12px 23px;border-radius:25px;font-weight:900;display:inline-flex;justify-content:center;align-items:center;gap:6px}.secondary{background:white;color:var(--navy)}.main:hover:not(:disabled){background:#275778}.secondary:hover:not(:disabled){background:var(--sky)}.student{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-top:18px}.student label{display:grid;gap:7px;flex:1;min-width:210px;font-weight:800}.student select{border:1px solid #B6CAD7;border-radius:12px;background:#fff;padding:12px;min-height:48px}.statusbar{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:16px}.statusbar strong{font-size:15px}.timer{font-variant-numeric:tabular-nums;font-weight:900;font-size:17px;background:var(--sky);border-radius:10px;padding:9px 13px}.track{height:8px;border-radius:99px;background:#DCEAF0;overflow:hidden;margin:12px 0 18px}.fill{height:100%;background:linear-gradient(90deg,#3EA5A1,var(--yellow));width:0;transition:width .2s}.numberrow{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:25px}.num{border:1px solid var(--line);border-radius:10px;min-width:36px;height:36px;background:#fff;font-weight:900}.num.answered{background:var(--sky);border-color:#83bfd7}.num.current{background:var(--navy);color:#fff;border-color:var(--navy)}.question{margin:12px 0 22px}.context{background:#F1F8FB;border-radius:14px;padding:17px;margin:16px 0;line-height:1.6;white-space:pre-line}.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{display:flex;align-items:center;gap:13px;width:100%;text-align:left;min-height:76px;padding:15px;border:2px solid var(--line);background:#FBFDFE;border-radius:15px;font-weight:800}.option:hover{border-color:#87BBD0;background:#F0FAFE}.option.selected{border-color:var(--blue);background:#E1F3FC}.option .letter{width:33px;height:33px;display:grid;place-items:center;background:#E6EDF2;border-radius:50%;flex:none}.option.selected .letter{background:var(--blue);color:white}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:30px}.navright{display:flex;gap:9px;flex-wrap:wrap}.smallbutton{border:0;background:none;text-decoration:underline;color:#4a6d84;padding:6px 0;font-weight:700}.error{color:#A93D4C;font-weight:800;min-height:1.3em;margin:10px 0}.scorehead{display:flex;gap:25px;align-items:center;flex-wrap:wrap}.scorecircle{width:130px;height:130px;border:9px solid #C5DDE9;border-radius:50%;display:grid;place-items:center;background:var(--sky);flex:none;text-align:center}.scorecircle.pass{background:var(--mint);border-color:#74BD9F}.scorecircle b{font-size:34px;line-height:1.1;display:block}.scorecircle small{font-weight:800}.scorehead h1{font-size:clamp(32px,5vw,52px)}.scorehead p{margin:6px 0}.review{border:1px solid var(--line);background:#FBFDFE;border-radius:14px;padding:17px;margin:10px 0;border-left:5px solid #74BD9F}.review.wrong{border-left-color:#D97681}.review p{margin:4px 0;font-size:14px}.verdict{font-weight:900;color:#197253}.review.wrong .verdict{color:#A93D4C}.resultactions{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.history{margin:20px 0}.historyrow{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 13px;background:#F4F9FC;border-radius:9px;margin:6px 0;font-size:14px;font-weight:800}.foot{text-align:center;font-size:12px;color:var(--muted);font-weight:700;margin-top:20px}[hidden]{display:none!important}
+@media(max-width:700px){.hero,.answers{grid-template-columns:1fr}.note{padding:17px}.wrap{margin:12px auto;padding:0 9px 20px}.panel{border-radius:16px;padding:20px}.stat{padding:12px}.stat b{font-size:22px}.stat small{font-size:11px}.top{padding:12px 15px}.topright{font-size:11px}.numberrow{gap:5px}.num{min-width:29px;height:33px}.nav{gap:8px}.main,.secondary{padding:10px 15px}.scorecircle{width:105px;height:105px}.scorecircle b{font-size:28px}.option{min-height:62px}}
+@media print{.top,.resultactions,.foot,.smallbutton{display:none!important}.wrap,.panel{margin:0;padding:10px;box-shadow:none;border:0}.review{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">English with Mr. Rengifo<small>ENGLISH FOR MEDICINE & ACADEMIC COMMUNICATION</small></div><div class="topright">ACADEMIC PLUS<br>SESSION 02</div></header>
+<main class="wrap">
+<section class="panel" id="welcome">
+<div class="hero"><div><div class="eyebrow">Session 02 · Exit Ticket</div><h1>Check what <em>you know!</em></h1><p class="muted">The Human Body in English · General English & Medical Communication</p><p>Demuestra lo que aprendiste en la segunda sesión. Selecciona la mejor respuesta para cada pregunta y envía tu evaluación cuando estés listo/a.</p></div><aside class="note"><div class="eyebrow">Tu objetivo</div><strong>7 / 10 o más</strong><p>Tienes hasta tres intentos. Solo verás tu calificación, el tiempo y la retroalimentación después de enviar cada intento.</p></aside></div>
+<div class="statgrid"><div class="stat"><b>10</b><small>Preguntas por intento</small></div><div class="stat"><b>3</b><small>Intentos como máximo</small></div><div class="stat"><b>70%</b><small>Nota mínima</small></div></div>
+<div class="callout">Selecciona tu nombre. Puedes cambiar las respuestas antes de enviarlas. Cada intento incluye preguntas diferentes. No hay límite de tiempo; se registra el tiempo que empleas.</div>
+<div class="student"><label for="studentName">Estudiante<select id="studentName"><option value="">Selecciona tu nombre</option><option value="israel">Israel Guerra</option><option value="leidy">Leidy Begazo</option></select></label><button class="main" id="start" disabled>Iniciar evaluación →</button></div><p class="muted" id="savedInfo" aria-live="polite"></p>
+</section>
+<section class="panel" id="quiz" hidden>
+<div class="statusbar"><div><div class="eyebrow">Exit Ticket · <span id="attemptLabel"></span></div><strong id="studentLabel"></strong></div><div class="timer" id="timer" aria-label="Tiempo transcurrido">⏱ 00:00</div></div>
+<div class="statusbar"><span id="progressLabel" class="muted"></span><span class="muted" id="answeredLabel"></span></div><div class="track"><div class="fill" id="progressFill"></div></div><div id="numberrow" class="numberrow" aria-label="Navegación de preguntas"></div>
+<div class="question"><div class="eyebrow" id="topic"></div><h2 id="questionText" tabindex="-1"></h2><div class="context" id="context" hidden></div><div class="answers" id="answers" role="group" aria-label="Alternativas de respuesta"></div></div>
+<p class="error" id="error" aria-live="polite"></p><div class="nav"><button class="secondary" id="prev">← Anterior</button><div class="navright"><button class="secondary" id="next">Siguiente →</button><button class="main" id="submit">Enviar intento</button></div></div>
+<button class="smallbutton" id="back">Guardar y volver al inicio</button>
+</section>
+<section class="panel" id="results" hidden>
+<div id="resultContent"></div><div class="resultactions"><button class="main" id="retry">Volver a intentar →</button><button class="secondary" id="download">Descargar mis resultados</button><button class="secondary" id="home">Volver al inicio</button></div><div id="review"></div>
+</section>
+<div class="foot">English with Mr. Rengifo · Academic Plus · Session 02</div>
+</main>
+<script>
+'use strict';
+// Each category has a parallel question for each of the three attempts.
+const bank=[
+ [
+  {
+   "topic": "Body regions",
+   "prompt": "Selecciona la palabra en inglés para «tórax / pecho».",
+   "correct": "Chest",
+   "wrong": [
+    "Neck",
+    "Back",
+    "Abdomen"
+   ],
+   "explain": "Chest significa tórax o pecho.",
+   "context": ""
+  },
+  {
+   "topic": "Body regions",
+   "prompt": "Selecciona la palabra en inglés para «espalda».",
+   "correct": "Back",
+   "wrong": [
+    "Head",
+    "Chest",
+    "Neck"
+   ],
+   "explain": "Back significa espalda.",
+   "context": ""
+  },
+  {
+   "topic": "Body regions",
+   "prompt": "Selecciona la expresión en inglés para «miembros inferiores».",
+   "correct": "Lower limbs",
+   "wrong": [
+    "Upper limbs",
+    "Chest",
+    "Neck"
+   ],
+   "explain": "Lower limbs significa miembros inferiores.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Medical & academic vocabulary",
+   "prompt": "Selecciona el equivalente en inglés de «articulación».",
+   "correct": "Joint",
+   "wrong": [
+    "Tissue",
+    "Artery",
+    "Organ"
+   ],
+   "explain": "Joint significa articulación.",
+   "context": ""
+  },
+  {
+   "topic": "Medical & academic vocabulary",
+   "prompt": "Selecciona el equivalente en inglés de «hígado».",
+   "correct": "Liver",
+   "wrong": [
+    "Kidney",
+    "Lung",
+    "Heart"
+   ],
+   "explain": "Liver significa hígado.",
+   "context": ""
+  },
+  {
+   "topic": "Medical & academic vocabulary",
+   "prompt": "Selecciona el equivalente en inglés de «cuaderno».",
+   "correct": "Notebook",
+   "wrong": [
+    "Image",
+    "Desk",
+    "Model"
+   ],
+   "explain": "Notebook significa cuaderno.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Articles · a / an",
+   "prompt": "Completa: It is ___ image of the lungs.",
+   "correct": "an",
+   "wrong": [
+    "a",
+    "no article (sin artículo)",
+    "are"
+   ],
+   "explain": "Image empieza con un sonido de vocal, por eso se utiliza an.",
+   "context": ""
+  },
+  {
+   "topic": "Articles · a / an",
+   "prompt": "Completa: They are ___ medical models.",
+   "correct": "no article (sin artículo)",
+   "wrong": [
+    "a",
+    "an",
+    "is"
+   ],
+   "explain": "Models es un sustantivo en plural; no se utiliza a ni an.",
+   "context": ""
+  },
+  {
+   "topic": "Articles · a / an",
+   "prompt": "Completa: This is ___ university.",
+   "correct": "a",
+   "wrong": [
+    "an",
+    "no article (sin artículo)",
+    "are"
+   ],
+   "explain": "University comienza con el sonido /j/, parecido a «y»; se utiliza a.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Regular plurals",
+   "prompt": "Completa el plural: One study, two ___.",
+   "correct": "studies",
+   "wrong": [
+    "studys",
+    "studyes",
+    "study"
+   ],
+   "explain": "Consonante + y: se cambia la y por -ies.",
+   "context": ""
+  },
+  {
+   "topic": "Regular plurals",
+   "prompt": "Completa el plural: One branch, three ___.",
+   "correct": "branches",
+   "wrong": [
+    "branchs",
+    "branchies",
+    "branch"
+   ],
+   "explain": "Después de ch, se añade -es.",
+   "context": ""
+  },
+  {
+   "topic": "Regular plurals",
+   "prompt": "Completa el plural: One kidney, two ___.",
+   "correct": "kidneys",
+   "wrong": [
+    "kidnies",
+    "kidneyes",
+    "kidney"
+   ],
+   "explain": "Vocal + y: se añade -s, sin cambiar la y.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Irregular plurals",
+   "prompt": "Selecciona el plural médico habitual: One vertebra, three ___.",
+   "correct": "vertebrae",
+   "wrong": [
+    "vertebri",
+    "vertebries",
+    "vertebraes"
+   ],
+   "explain": "Vertebrae es el plural habitual en terminología médica.",
+   "context": ""
+  },
+  {
+   "topic": "Irregular plurals",
+   "prompt": "Completa el plural: One foot, two ___.",
+   "correct": "feet",
+   "wrong": [
+    "foots",
+    "feets",
+    "foot"
+   ],
+   "explain": "Foot tiene el plural irregular feet.",
+   "context": ""
+  },
+  {
+   "topic": "Irregular plurals",
+   "prompt": "Completa el plural: One woman, two ___.",
+   "correct": "women",
+   "wrong": [
+    "womans",
+    "womanes",
+    "woman"
+   ],
+   "explain": "Woman cambia a women en plural.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Demonstratives",
+   "prompt": "Completa la oración. Hay dos modelos lejos de ti: ___ are models.",
+   "correct": "Those",
+   "wrong": [
+    "This",
+    "That",
+    "These"
+   ],
+   "explain": "Those se usa para varios objetos alejados.",
+   "context": ""
+  },
+  {
+   "topic": "Demonstratives",
+   "prompt": "Completa la oración. Hay una imagen cerca de ti: ___ is an image.",
+   "correct": "This",
+   "wrong": [
+    "That",
+    "These",
+    "Those"
+   ],
+   "explain": "This se usa para un objeto cercano.",
+   "context": ""
+  },
+  {
+   "topic": "Demonstratives",
+   "prompt": "Completa la oración. Hay tres libros cerca de ti: ___ are books.",
+   "correct": "These",
+   "wrong": [
+    "This",
+    "That",
+    "Those"
+   ],
+   "explain": "These se usa para varios objetos cercanos.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Verb be · singular / plural",
+   "prompt": "Selecciona la oración correcta.",
+   "correct": "These are kidneys.",
+   "wrong": [
+    "These is kidneys.",
+    "This are kidneys.",
+    "These am kidneys."
+   ],
+   "explain": "These y kidneys son plurales: se utiliza are.",
+   "context": ""
+  },
+  {
+   "topic": "Verb be · singular / plural",
+   "prompt": "Selecciona la oración correcta.",
+   "correct": "That is a bone model.",
+   "wrong": [
+    "That are a bone model.",
+    "Those is a bone model.",
+    "That am a bone model."
+   ],
+   "explain": "That es singular: se utiliza is y a antes de bone.",
+   "context": ""
+  },
+  {
+   "topic": "Verb be · singular / plural",
+   "prompt": "Selecciona la oración negativa correcta.",
+   "correct": "Those aren’t images.",
+   "wrong": [
+    "Those isn’t images.",
+    "That aren’t images.",
+    "Those am not images."
+   ],
+   "explain": "Those es plural: la forma negativa es are not / aren’t.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Questions & short answers",
+   "prompt": "Selecciona la respuesta afirmativa corta: “Are those arteries?”",
+   "correct": "Yes, they are.",
+   "wrong": [
+    "Yes, it is.",
+    "Yes, they’re.",
+    "Yes, they is."
+   ],
+   "explain": "En una respuesta afirmativa corta no se contrae el verbo be. Para plural: Yes, they are.",
+   "context": ""
+  },
+  {
+   "topic": "Questions & short answers",
+   "prompt": "Selecciona la pregunta correcta para identificar varios objetos cercanos.",
+   "correct": "What are these?",
+   "wrong": [
+    "What is these?",
+    "What these are?",
+    "What am these?"
+   ],
+   "explain": "What + are + these?",
+   "context": ""
+  },
+  {
+   "topic": "Questions & short answers",
+   "prompt": "Selecciona la respuesta negativa corta: “Is that a muscle?”",
+   "correct": "No, it isn’t.",
+   "wrong": [
+    "No, they aren’t.",
+    "No, it aren’t.",
+    "No, it is."
+   ],
+   "explain": "Para un objeto singular: No, it isn’t.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Pronunciation · plural endings",
+   "prompt": "¿Qué sonido tiene la terminación plural de “hearts”?",
+   "correct": "/s/",
+   "wrong": [
+    "/z/",
+    "/ɪz/",
+    "/t/"
+   ],
+   "explain": "Heart termina en /t/, un sonido sordo: se añade /s/.",
+   "context": ""
+  },
+  {
+   "topic": "Pronunciation · plural endings",
+   "prompt": "¿Qué sonido tiene la terminación plural de “nerves”?",
+   "correct": "/z/",
+   "wrong": [
+    "/s/",
+    "/ɪz/",
+    "/t/"
+   ],
+   "explain": "Nerve termina en /v/, un sonido sonoro: se añade /z/.",
+   "context": ""
+  },
+  {
+   "topic": "Pronunciation · plural endings",
+   "prompt": "¿Qué sonido tiene la terminación plural de “branches”?",
+   "correct": "/ɪz/",
+   "wrong": [
+    "/s/",
+    "/z/",
+    "/t/"
+   ],
+   "explain": "Branch termina en /tʃ/: el plural añade una sílaba /ɪz/.",
+   "context": ""
+  }
+ ],
+ [
+  {
+   "topic": "Reading · medical classroom",
+   "prompt": "Lee el texto y responde: What is on the far table?",
+   "correct": "A model of the brain",
+   "wrong": [
+    "A kidney model",
+    "Three bones",
+    "Two books"
+   ],
+   "explain": "El texto indica que en la mesa lejana hay un modelo del cerebro.",
+   "context": "Welcome to the anatomy classroom. This is a model of a kidney. These are three bones. That is a model of the brain on the far table. Those are two books."
+  },
+  {
+   "topic": "Reading · medical classroom",
+   "prompt": "Lee el texto y responde: How many images are near the lecturer?",
+   "correct": "Two",
+   "wrong": [
+    "Three",
+    "Four",
+    "One"
+   ],
+   "explain": "El texto dice “These are two images of the heart on my desk”.",
+   "context": "Hello, I am Dr. Morgan. These are two images of the heart on my desk. That is a model of a lung across the room. Those are four notebooks for medical students."
+  },
+  {
+   "topic": "Reading · medical classroom",
+   "prompt": "Lee el texto y responde: What are those objects on the far table?",
+   "correct": "Four boxes",
+   "wrong": [
+    "Two models",
+    "Three books",
+    "Four images"
+   ],
+   "explain": "El texto dice “Those are four boxes on the far table”.",
+   "context": "Good morning. This is an anatomy model. These are three books on my desk. That is an image of the liver. Those are four boxes on the far table."
+  }
+ ]
+];
+const $=id=>document.getElementById(id), names={israel:'Israel Guerra',leidy:'Leidy Begazo'};
+const key='mr-rengifo:medicine:s02:exit:v1';
+let memory={},storageOK=true;try{const probe=key+':probe';localStorage.setItem(probe,'1');localStorage.removeItem(probe);memory=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch(e){storageOK=false; memory={};}
+let student='',state=null,idx=0,timerId=null,showingResult=null;
+function save(){if(storageOK){try{localStorage.setItem(key,JSON.stringify(memory));}catch(e){storageOK=false;}}}
+function getState(id){return memory[id]||(memory[id]={history:[],active:null,order:shuffle([0,1,2])});}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+// Variable answer frequencies and rejection of obvious repeated sequences.
+function positions(){
+  let a;
+  do {
+    a=Array.from({length:10},()=>Math.floor(Math.random()*4));
+  } while(hasVisiblePattern(a));
+  return a;
+}
+function hasVisiblePattern(a){
+  const counts=[0,0,0,0];
+  a.forEach(v=>counts[v]++);
+  if(counts.some(n=>n<1||n>4))return true;
+  if(a.some((v,i)=>i>=2&&v===a[i-1]&&v===a[i-2]))return true;
+  for(let size=2;size<=5;size++){
+    for(let start=0;start+2*size<=a.length;start++){
+      if(a.slice(start,start+size).every((v,j)=>v===a[start+size+j]))return true;
+    }
+  }
+  for(let start=0;start+4<=a.length;start++){
+    const b=a.slice(start,start+4);
+    if(b.every((v,j)=>v===j)||b.every((v,j)=>v===3-j))return true;
+  }
+  return false;
+}
+function generate(n){const variant=state.order[n-1];const p=positions();return shuffle(bank).map((group,i)=>{const q=group[variant];const choices=shuffle(q.wrong);choices.splice(p[i],0,q.correct);return {...q,choices};});}
+function elapsed(start){return Math.max(0,Math.floor((Date.now()-start)/1000));}
+function fmt(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60),sec=s%60;return (h?String(h).padStart(2,'0')+':':'')+String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0');}
+function screen(id){['welcome','quiz','results'].forEach(v=>$(v).hidden=v!==id);clearInterval(timerId);timerId=null;window.scrollTo(0,0);}
+function completed(){return state.history.some(r=>r.score>=7)||state.history.length>=3;}
+function updateWelcome(){student=$('studentName').value;const btn=$('start');btn.disabled=!student;if(!student){$('savedInfo').textContent='';btn.textContent='Iniciar evaluación →';return;}state=getState(student);let label=state.active?'Continuar intento →':completed()?'Ver resultados →':state.history.length?'Iniciar siguiente intento →':'Iniciar evaluación →';btn.textContent=label;$('savedInfo').textContent=state.active?'Tienes un intento en curso.':completed()?'Has finalizado tu evaluación.':(3-state.history.length)+' intento(s) disponible(s).';if(!storageOK)$('savedInfo').textContent+=' No se puede guardar el progreso en este navegador; mantén esta pestaña abierta.';}
+function begin(){if(!student)return;state=getState(student);if(completed()){showResult(state.history[state.history.length-1]);return;}if(!state.active){const n=state.history.length+1;state.active={n,questions:generate(n),answers:Array(10).fill(null),started:Date.now(),index:0};save();}idx=state.active.index;screen('quiz');render();tick();timerId=setInterval(tick,300);}
+function tick(){if(state?.active)$('timer').textContent='⏱ '+fmt(elapsed(state.active.started));}
+function render(){const a=state.active,q=a.questions[idx],answered=a.answers.filter(x=>x!==null).length;
+$('attemptLabel').textContent='Intento '+a.n+' de 3';$('studentLabel').textContent=names[student];$('progressLabel').textContent='Pregunta '+(idx+1)+' de 10';$('answeredLabel').textContent=answered+'/10 respondidas';$('progressFill').style.width=answered*10+'%';$('topic').textContent=q.topic;$('questionText').textContent=q.prompt;$('context').hidden=!q.context;$('context').textContent=q.context;$('error').textContent='';
+$('numberrow').replaceChildren();a.questions.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.className='num'+(a.answers[i]!==null?' answered':'')+(i===idx?' current':'');b.textContent=i+1;b.setAttribute('aria-label','Pregunta '+(i+1)+(a.answers[i]!==null?', respondida':''));if(i===idx)b.setAttribute('aria-current','step');b.onclick=()=>go(i);$('numberrow').append(b);});
+$('answers').replaceChildren();q.choices.forEach((choice,i)=>{const b=document.createElement('button');b.type='button';b.className='option'+(a.answers[idx]===i?' selected':'');b.setAttribute('aria-pressed',String(a.answers[idx]===i));const l=document.createElement('span');l.className='letter';l.textContent='ABCD'[i];const t=document.createElement('span');t.textContent=choice;b.append(l,t);b.onclick=()=>{a.answers[idx]=i;save();render();$('answers').children[i].focus();};$('answers').append(b);});
+$('prev').disabled=idx===0;$('next').hidden=idx===9;$('submit').textContent=answered===10?'Enviar intento':'Enviar intento ('+answered+'/10)';}
+function go(i){if(i<0||i>=10)return;idx=i;state.active.index=i;save();render();$('questionText').focus({preventScroll:true});}
+function submit(){const a=state.active;if(!a)return;let vacant=a.answers.findIndex(x=>x===null);if(vacant>=0){go(vacant);$('error').textContent='Responde las 10 preguntas antes de enviar tu intento.';return;}const items=a.questions.map((q,i)=>({topic:q.topic,prompt:q.prompt,context:q.context,chosen:q.choices[a.answers[i]],correct:q.correct,ok:q.choices[a.answers[i]]===q.correct,explain:q.explain}));const r={n:a.n,student,score:items.filter(x=>x.ok).length,seconds:elapsed(a.started),date:new Date().toISOString(),items};state.history.push(r);state.active=null;save();showResult(r);}
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
+function showResult(r){showingResult=r;screen('results');const pass=r.score>=7,done=completed(),root=$('resultContent');root.replaceChildren();const heading=el('div','scorehead');const circle=el('div','scorecircle'+(pass?' pass':''));let circText=el('div');circText.append(el('b','',r.score+'/10'),el('small','',pass?'APROBADO':'POR MEJORAR'));circle.append(circText);const summary=el('div');summary.append(el('div','eyebrow','Intento '+r.n+' de 3 · '+names[student]),el('h1','',pass?'¡Bien hecho!':done?'¡Sigue practicando!':'¡Vas por buen camino!'),el('p','muted',pass?'Alcanzaste la nota mínima del 70%.':done?'Has utilizado los tres intentos. Revisa tu retroalimentación con tu profesor.':'Revisa tus respuestas e intenta otro conjunto de preguntas cuando estés listo/a.'));heading.append(circle,summary);root.append(heading);
+const stats=el('div','statgrid');[['Respuestas correctas',r.score+'/10'],['Tiempo empleado',fmt(r.seconds)],['Intentos restantes',pass?'Finalizado':String(3-state.history.length)]].forEach(([label,val])=>{const card=el('div','stat');card.append(el('b','',val),el('small','',label));stats.append(card)});root.append(stats);
+const history=el('div','history');history.append(el('h3','','Tu historial de intentos'));state.history.forEach(x=>{const row=el('div','historyrow');row.append(el('span','','Intento '+x.n),el('span','',x.score+'/10 · '+fmt(x.seconds)),el('span','',x.score>=7?'Aprobado':'Menos del 70%'));history.append(row);});root.append(history);$('retry').hidden=done;$('download').hidden=false;
+const review=$('review');review.replaceChildren(el('h3','','Retroalimentación por pregunta'));r.items.forEach((x,i)=>{const item=el('article','review'+(x.ok?'':' wrong'));item.append(el('span','verdict',(x.ok?'✓ Correcta':'✕ Incorrecta')+' · Pregunta '+(i+1)+' · '+x.topic),el('p','',x.prompt));if(x.context)item.append(el('p','muted',x.context));item.append(el('p','','Tu respuesta: '+x.chosen));if(!x.ok)item.append(el('p','','Respuesta correcta: '+x.correct));item.append(el('p','muted',x.explain));review.append(item);});}
+function download(){let r=showingResult;if(!r)return;const lines=['ENGLISH WITH MR. RENGIFO','English for Medicine & Academic Communication','Session 02 | Exit Ticket',names[student], 'Fecha: '+new Date(r.date).toLocaleString('es-PE'),'',...state.history.map(x=>'Intento '+x.n+': '+x.score+'/10 | Tiempo '+fmt(x.seconds)+' | '+(x.score>=7?'APROBADO':'MENOS DEL 70%')),'','Retroalimentación del último intento:'];r.items.forEach((x,i)=>lines.push((i+1)+'. '+x.prompt,x.context||'','Tu respuesta: '+x.chosen,'Respuesta correcta: '+x.correct,(x.ok?'Correcta. ':'Incorrecta. ')+x.explain,''));const blob=new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Session_02_Exit_Ticket_'+names[student].replaceAll(' ','_')+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function home(){screen('welcome');updateWelcome();}
+$('studentName').addEventListener('change',updateWelcome);$('start').onclick=begin;$('prev').onclick=()=>go(idx-1);$('next').onclick=()=>go(idx+1);$('submit').onclick=submit;$('retry').onclick=begin;$('download').onclick=download;$('home').onclick=home;$('back').onclick=home;updateWelcome();
+</script>
+</body></html>
